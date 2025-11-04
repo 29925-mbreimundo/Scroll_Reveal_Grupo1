@@ -1,0 +1,126 @@
+
+body {
+  font-family: 'Titillium Web', sans-serif;
+  color: #333;
+  background: #fff;
+}
+
+/* Navbar */
+.navbar-custom {
+  background: #f6ede2;
+  box-shadow: 0 2px 8px rgba(50,50,50,0.04);
+  backdrop-filter: blur(4px);
+  font-weight: bold
+}
+.logo{
+  height: 50px;
+  margin-top: -10px;
+  margin-bottom: 3px;
+}
+
+/* HERO */
+.hero-title {
+  font-weight: bold;
+  font-size: 3rem;
+  color: #6b2740;
+  margin-bottom: 0.5rem;
+}
+.hero-subtitle {
+  font-size: 1.25rem;
+  color: #6b3a4b;
+}
+
+.hero-image { 
+  display: block; 
+  max-height: 520px; 
+  object-fit: cover; 
+}
+.hero-overlay-text {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 16px;
+  padding: 12px 20px;
+  margin: 0 12px;
+  border-radius: 8px;
+  backdrop-filter: blur(4px);
+}
+.hero-overlay-text .hero-title { 
+  color: #5a1f32; 
+  font-size: 2.2rem; 
+  margin: 0; 
+}
+.hero-overlay-text .hero-subtitle { 
+  color: #5a2632; 
+  margin: 6px 0 0; 
+  font-size: 1rem; 
+}
+
+/* TESTIMONIALS */
+.section-title {
+  color: #6b2740;
+}
+.testimonial {
+  background: #fff7f2;
+}
+.testimonial-cliente{
+  background: #ffffff;
+  border-radius: 10px;
+}
+.testimonial-img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border: 4px solid #fff;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+
+/* ABOUT */
+#about {
+  background: #fff;
+}
+.about-history-row { margin-bottom: 1.5rem; }
+.about-history-img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+.about-history {
+  border-radius: 12px;
+  padding: 1.25rem;
+}
+.about-history-title {
+  font-size: 1.8rem;
+  color: #6b2740;
+  margin-bottom: 0.4rem;
+}
+.about-history-text {
+  color: #3a3a3a;
+  font-size: 1rem;
+}
+
+/* PRODUCTS */
+.product-card img {
+  height: 180px;
+  object-fit: cover;
+}
+.btn-pastel {
+  background: #ffdfe6;
+  color: #6b2740;
+  border: none;
+}
+.btn-pastel:hover {
+  background: #ffcad6;
+  color: #5a1f38;
+}
+
+/* CONTACT */
+.contact-section {
+  background: #fff7f2;
+
+}
+.contact-section .card {
+  background: rgba(255,255,255,0.95);
+  background-position: right;
+}
+

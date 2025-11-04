@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ScrollReveal-Grupo1-Reposteria</title>
+    <!-- GOOGLE FONTS -->
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Rubik:ital,wght@0,300..900;1,300..900&family=Titillium+Web:ital,wght@0,200;0,300;0,400;0,600;0,700;0,900;1,200;1,300;1,400;1,600;1,700&display=swap" rel="stylesheet">
+    <!-- BOOTSTRAP 4 -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" crossorigin="anonymous">
+    <!-- SCROLLREVEAL -->
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <!-- CUSTOM CSS -->
+    <link rel="stylesheet" href="css/main.css">
+  </head>
+  <body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top navbar-custom">
+      <div class="container">
+        <a class="navbar-brand" href="#">
+          <img src="img/logo.png" alt="Logo" class="logo">
+        </a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+          <div class="navbar-nav ml-auto">
+            <a class="nav-item nav-link" href="#hero">Inicio</a>
+            <a class="nav-item nav-link" href="#about">Historia</a>
+            <a class="nav-item nav-link" href="#products">Productos</a>
+            <a class="nav-item nav-link" href="#contact">Contacto</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- HERO / INICIO -->
+    <header id="hero" class="hero d-flex align-items-center">
+      <div class="overlay"></div>
+      <div class="container hero-content">
+        <div class="hero-media position-relative">
+          <img src="img/Reposteria.png" alt="Repostería" class="img-fluid hero-image w-100 rounded">
+          <div class="hero-overlay-text text-center">
+            <h1 class="hero-title">Endulzamos tus momentos especiales</h1>
+            <p class="hero-subtitle">Pasteles personalizados para cada ocasión.</p>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- TESTIMONIALES -->
+    <section id="testimonial" class="py-5 testimonial">
+      <div class="container ">
+        <h2 class="section-title text-center mb-4">Testimonios</h2>
+        <div class="row justify-content-center testimonial-section">
+
+          <div class="col-md-3 col-sm-6 mb-3 ">
+            <div class="text-center p-3 shadow-sm testimonial-cliente">
+              <img src="img/M1.jpg" alt="cliente" class="rounded-circle testimonial-img mb-2">
+              <p class="mb-1">"El pastel fue perfecto, diseño y sabor excepcionales."</p>
+              <small class="text-muted">— María G.</small>
+            </div>
+          </div>
+          <div class="col-md-3 col-sm-6 mb-3 ">
+            <div class=" text-center p-3 shadow-sm testimonial-cliente">
+              <img src="img/H1.jpg" alt="cliente" class="rounded-circle testimonial-img mb-2">
+              <p class="mb-1">"Entrega puntual y atención al detalle. Recomendado."</p>
+              <small class="text-muted">— Jorge R.</small>
+            </div>
+          </div>
+          <div class="col-md-3 col-sm-6 mb-3">
+            <div class=" text-center p-3 shadow-sm testimonial-cliente">
+              <img src="img/M2.jpg" alt="cliente" class="rounded-circle testimonial-img mb-2">
+              <p class="mb-1">"Sabores naturales y textura perfecta. ¡Volveré a pedir!"</p>
+              <small class="text-muted">— Ana P.</small>
+            </div>
+          </div>
+          <div class="col-md-3 col-sm-6 mb-3">
+            <div class=" text-center p-3 shadow-sm testimonial-cliente">
+              <img src="img/H2.jpg" alt="cliente" class="rounded-circle testimonial-img mb-2">
+              <p class="mb-1">"Atención personalizada y diseño único para nuestra boda."</p>
+              <small class="text-muted">— Luis M.</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- NOSOTROS -->
+    <section id="about" class="py-5">
+      <div class="container">
+        <!-- Historia / Origen -->
+        <div class="row align-items-center mb-4 about-history-row">
+          <div class="col-md-6 mb-4 mb-md-0">
+            <img src="img/Historia.png" alt="Familia horneando" class="img-fluid rounded shadow-sm about-history-img">
+          </div>
+          <div class="col-md-6">
+            <div class="about-history ">
+              <h3 class="about-history-title text-center">Historia</h3>
+              <br>
+              <p class="about-history-text text-justify">“Dulce Sabor nació en 2018 como un pequeño sueño familiar en la cocina de nuestra casa. 
+                Desde entonces, nuestra pasión por el arte dulce nos ha llevado a crear momentos inolvidables para cada cliente,
+                 combinando creatividad, sabor y amor en cada detalle. Comenzamos horneando pasteles para familiares y amigos, 
+                 pero pronto nuestra dedicación y el cariño que ponemos en cada receta nos hicieron crecer. Hoy somos una pastelería
+                  reconocida por nuestros productos artesanales, personalizados y cuidadosamente elaborados, donde cada pastel, cupcake 
+                  o postre cuenta una historia única. Nuestro objetivo siempre ha sido endulzar la vida de nuestros clientes y convertir 
+                  cada celebración en un recuerdo delicioso e inolvidable.”</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRODUCTOS -->
+    <section id="products" class="py-5 bg-light">
+      <div class="container">
+        <h2 class="section-title text-center mb-4">Productos</h2>
+        <br>
+        <div class="row">
+          <!-- repeat 6 tarjetas -->
+          <div class="col-md-4 mb-4">
+            <div class="card product-card shadow-sm">
+              <img src="img/Croissant.png" class="card-img-top" alt="Croissant">
+              <div class="card-body text-center">
+                <h5 class="card-title">Croissant</h5>
+                <a href="#" class="btn btn-pastel">Seleccionar</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4 mb-4">
+            <div class="card product-card shadow-sm">
+              <img src="img/cheesecake.jpg" class="card-img-top" alt="Cheesecake">
+              <div class="card-body text-center">
+                <h5 class="card-title">Cheesecake</h5>
+                <a href="#" class="btn btn-pastel">Seleccionar</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4 mb-4">
+            <div class="card product-card shadow-sm">
+              <img src="img/Macarrones.jpg" class="card-img-top" alt="Macarrones">
+              <div class="card-body text-center">
+                <h5 class="card-title">Macarrones</h5>
+                <a href="#" class="btn btn-pastel">Seleccionar</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4 mb-4">
+            <div class="card product-card shadow-sm">
+              <img src="img/Galletas.jpg" class="card-img-top" alt="Galletas">
+              <div class="card-body text-center">
+                <h5 class="card-title">Galletas</h5>
+                <a href="#" class="btn btn-pastel">Seleccionar</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4 mb-4">
+            <div class="card product-card shadow-sm">
+              <img src="img/Enrrollados.jpg" class="card-img-top" alt="Enrollados">
+              <div class="card-body text-center">
+                <h5 class="card-title">Enrollados y Bizcochos</h5>
+                <a href="#" class="btn btn-pastel">Seleccionar</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4 mb-4">
+            <div class="card product-card shadow-sm">
+              <img src="img/Cafe.jpg" class="card-img-top" alt="Cafés">
+              <div class="card-body text-center">
+                <h5 class="card-title">Cafés y Bebidas</h5>
+                <a href="#" class="btn btn-pastel">Seleccionar</a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+
+    <footer id="contact" class="py-5 contact-section">
+      <div class="container">
+        <h2 class="section-title text-center mb-4">Contacto</h2>
+        <div class="row">
+          <div class="col-md-6">
+            <form class="card mt-4 form">
+              <div class="card-body ">
+                <div class="form-group">
+                  <input type="text" class="form-control" placeholder="Name">
+                </div>
+                <div class="form-group">
+                  <input type="text" class="form-control" placeholder="Email">
+                </div>
+                <div class="form-group">
+                  <textarea cols="30" rows="10" placeholder="Message" class="form-control"></textarea>
+                </div>
+                <button class="btn btn-outline-secondary btn-block">
+                  Send
+                </button>
+              </div>
+            </form>
+          </div>  
+          <div class="col-md-6 ">
+            <br><br>
+            <img src="img/Form.png" alt="Form" class="img-fluid rounded shadow-sm imagen-form">
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- SCRIPTS -->
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.min.js" crossorigin="anonymous"></script>
+
+    <script>
+      // ScrollReveal configuration
+      window.sr = ScrollReveal({ distance: '30px', duration: 800, easing: 'ease-in-out', reset: false });
+
+      sr.reveal('.navbar-custom', 
+      { 
+        origin: 'top', 
+        distance: '10px', 
+        duration: 800 
+      });
+      sr.reveal('.hero-title', 
+      { 
+        origin: 'bottom', 
+        delay: 200, 
+        distance: '40px' 
+      });
+      sr.reveal('.hero-subtitle', 
+      { 
+        origin: 'bottom', 
+        delay: 350, 
+        distance: '20px' 
+      });
+
+      sr.reveal('.testimonial-section', {
+      duration: 2000,
+      origin: 'left',
+      distance: '300px',
+      viewFactor: 0.2
+      });
+
+      sr.reveal('.about-history', 
+      { 
+        origin: 'right', 
+        distance: '100px', 
+        opacity: 0 
+      });
+
+      sr.reveal('.product-card', 
+      { 
+        interval: 300, 
+        origin: 'bottom', 
+        distance: '30px' 
+      });
+
+      sr.reveal('.form', 
+      { 
+        origin: 'top', 
+        distance: '50px', 
+        duration: 800 
+      });
+
+      sr.reveal('.imagen-form', 
+      { 
+        origin: 'right', 
+        distance: '80px', 
+        opacity: 0 
+      });
+      
+
+      document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+          behavior: 'smooth'
+        });
+      });
+    });
+    </script>
+  </body>
+</html>
